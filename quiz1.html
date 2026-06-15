@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Quiz 1</title>
+
+<link rel="stylesheet" href="estilo.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="favicon/amar.png">
+</head>
+
+<body>
+<audio id="musicaFundo" autoplay loop>
+    <source src="temporada4/musica/ANAVIT_RIA_Lenine_-_Lisboa_(mp3.pm).mp3" type="audio/mpeg">
+</audio>
+<div class="coracoes"></div>
+
+<section class="quiz-container">
+
+<h1 class="titulo-quiz">
+🔒 Temporada 2 Bloqueada
+</h1>
+
+<p class="texto-quiz">
+Responda corretamente pelo menos 2 perguntas para desbloquear a próxima temporada.
+</p>
+
+<div class="pergunta">
+
+<h3>Onde foi nosso primeiro encontro?</h3>
+
+<label>
+<input type="radio" name="p1" value="0">
+Restaurante
+</label>
+
+<label>
+<input type="radio" name="p1" value="1">
+Sorveteria
+</label>
+
+<label>
+<input type="radio" name="p1" value="0">
+Shopping
+</label>
+
+</div>
+
+<div class="pergunta">
+
+<h3>Quem disse "eu te amo" primeiro?</h3>
+
+<label>
+<input type="radio" name="p2" value="1">
+Vinícius
+</label>
+
+<label>
+<input type="radio" name="p2" value="0">
+Wendy
+</label>
+
+</div>
+
+<div class="pergunta">
+
+<h3>Qual foi nossa primeira viagem?</h3>
+
+<label>
+<input type="radio" name="p3" value="0">
+Mosqueiro
+</label>
+
+<label>
+<input type="radio" name="p3" value="1">
+Salinas
+</label>
+
+<label>
+<input type="radio" name="p3" value="0">
+Fortaleza
+</label>
+
+</div>
+
+<button class="btn-verificar" onclick="verificarQuiz1()">
+❤️ Verificar Respostas
+</button>
+
+<div id="resultadoQuiz"></div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

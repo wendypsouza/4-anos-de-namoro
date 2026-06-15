@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Quiz 2</title>
+
+<link rel="stylesheet" href="estilo.css">
+
+<link rel="icon" type="image/png" href="favicon/amar.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<audio id="musicaFundo" autoplay loop>
+    <source src="temporada4/musica/ANAVIT_RIA_Lenine_-_Lisboa_(mp3.pm).mp3" type="audio/mpeg">
+</audio>
+<div class="coracoes"></div>
+
+<section class="quiz-container">
+
+<h1 class="titulo-quiz">
+🔒 Temporada 3 Bloqueada
+</h1>
+
+<p class="texto-quiz">
+Apenas quem conhece bem essa história consegue continuar...
+</p>
+
+<div class="pergunta">
+
+<h3>Qual dessas comidas eu mais gosto?</h3>
+
+<label><input type="radio" name="p1" value="0"> HAMBÚRGUER</label>
+<label><input type="radio" name="p1" value="0"> HARUMAKI</label>
+<label><input type="radio" name="p1" value="1"> PIZZA</label>
+
+</div>
+
+<div class="pergunta">
+
+<h3>Qual foi o primeiro apelido carinhoso que você me deu?</h3>
+
+<label><input type="radio" name="p2" value="0"> AMOR</label>
+<label><input type="radio" name="p2" value="1"> COISA QUERIDA</label>
+<label><input type="radio" name="p2" value="0"> BEBEZINHA</label>
+
+</div>
+
+<div class="pergunta">
+
+<h3>Qual cor de roupa eu mais usei?</h3>
+
+<label><input type="radio" name="p3" value="1"> PRETO</label>
+<label><input type="radio" name="p3" value="0"> ROSA</label>
+<label><input type="radio" name="p3" value="0"> TONS NUDE</label>
+
+</div>
+
+<button class="btn-verificar" onclick="verificarQuiz2()">
+❤️ Verificar Respostas
+</button>
+
+<div id="resultadoQuiz2"></div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

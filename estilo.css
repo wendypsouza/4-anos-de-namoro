@@ -1,0 +1,752 @@
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: black;
+    color: white;
+}
+.cabecalho {
+    background-color: #141414;
+    padding: 1rem 1rem;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    flex-direction: row;
+    gap: 40px;
+}
+.cabecalho nav{
+    margin-top: 0.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.cabecalho nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+.banner{
+    position: relative;
+    background: url(fotos/17.jpeg) no-repeat center 40%/cover;
+    padding: 200px 1rem 1rem;
+    background-size: cover;
+}
+.banner::after{
+    content: '';
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.24), rgba(0, 0, 0, 0.377));
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+}
+.conteudo{
+    position: relative;
+    max-width: 100%;
+    color: white;
+    z-index: 2;
+}
+.titulo{
+    font-family: "Great Vibes", cursive;
+    font-size: 40px;
+    margin: 0;
+}
+.detalhes{
+    margin: 10px;
+    font-size: 12px;
+    color: #ccc;
+}
+.descricao{
+    font-size: 14px;
+    line-height: 1.5;
+}
+.botoes{
+    margin-top: 20px;
+}
+.botoes button{
+    background: #fff;
+    color: black;
+    border: none;
+    padding: 10px 16px;
+    margin-right: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+}
+.momentos{
+    padding: 1.5rem 1rem;
+}
+.momentos h2{
+    margin-bottom: 1rem;
+    font-size: 20px;
+}
+.swiper{
+    width: 100%;
+    padding-bottom: 20px;
+}
+.swiper-slide {
+    width: auto !important;
+}
+.swiper-slide img{
+    display: block;
+    width: 250px;
+    border-radius: 5px;
+    margin: 0 auto;
+}
+@media(min-width: 900px){
+    .swiper-slide img{
+        width: 450px;
+    }
+
+}
+
+/*Começando o estilo da temporada 1*/
+.temporada{
+    position: relative;
+    min-height: 100vh;
+    padding: 40px 20px;
+    background: black;
+    overflow: hidden;
+    z-index: 2;
+}
+.titulo-temporada{
+    text-align: center;
+    font-family: "Great Vibes", cursive;
+    font-size: 55px;
+    color: white;
+}
+.subtitulo-temporada{
+    text-align: center;
+    margin-bottom: 30px;
+}
+.caixa-texto{
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #f51f1f6b;
+    backdrop-filter: blur(8px);
+    border-radius: 20px;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.8;
+}
+.galeria-temporada{
+    margin-top: 40px;
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap: 15px;
+}
+.galeria-temporada img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.container-continuar{
+    text-align: center;
+    margin-top: 40px;
+}
+.btn-continuar{
+    background: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.bloco-fotos{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+    margin:35px 0;
+}
+
+.bloco-fotos img{
+    width:280px;
+    height:350px;
+    object-fit:cover;
+    border-radius:15px;
+
+    opacity:0;
+    transform:translateY(40px);
+
+    animation: surgirFoto 1s forwards;
+}
+
+.bloco-fotos img:nth-child(2){
+    animation-delay:0.3s;
+}
+
+.bloco-fotos img:nth-child(3){
+    animation-delay:0.6s;
+}
+
+@keyframes surgirFoto{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+/* corações na tela parte 1 */
+.coracoes{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 999;
+    pointer-events: none;
+}
+
+.coracao{
+    position:absolute;
+    bottom:-50px;
+    color:#ff4d6d;
+    filter: drop-shadow(0 0 8px #ff3366);
+    font-size:20px;
+    animation:subirCoracao linear forwards;
+}
+
+@keyframes subirCoracao{
+    0%{
+        transform:translateY(0);
+        opacity:0;
+    }
+
+    20%{
+        opacity:0.8;
+    }
+
+    100%{
+        transform:translateY(-110vh);
+        opacity:0;
+    }
+}
+
+/* Criação do quiz1 */
+.quiz-container{
+    max-width:800px;
+    margin:auto;
+    padding:40px 20px;
+    position:relative;
+    z-index:2;
+}
+
+.titulo-quiz{
+    text-align:center;
+    font-family:"Great Vibes", cursive;
+    font-size:55px;
+}
+
+.texto-quiz{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.pergunta{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(8px);
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+.pergunta h3{
+    margin-top:0;
+}
+
+.pergunta label{
+    display:block;
+    margin:12px 0;
+    cursor:pointer;
+}
+
+.btn-verificar{
+    display:block;
+    margin:auto;
+    border:none;
+    padding:15px 30px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+#resultadoQuiz{
+    text-align:center;
+    margin-top:30px;
+}
+
+/* Criação da temporada 2*/
+.temporada2{
+    position:relative;
+    z-index:2;
+    padding:40px 20px;
+}
+
+.frase-temporada2{
+    text-align:center;
+    font-size:22px;
+    margin-top:20px;
+}
+
+.texto-temporada2{
+    text-align:center;
+    max-width:700px;
+    margin:20px auto 50px;
+    line-height:1.8;
+}
+
+.mural-memorias{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.mural-memorias img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+
+    border-radius:15px;
+
+    opacity:0;
+
+    transform:scale(0.7);
+
+    animation:aparecerMemoria 1s forwards;
+}
+
+.mural-memorias img:nth-child(1){animation-delay:0s;}
+.mural-memorias img:nth-child(2){animation-delay:1s;}
+.mural-memorias img:nth-child(3){animation-delay:2s;}
+.mural-memorias img:nth-child(4){animation-delay:3s;}
+.mural-memorias img:nth-child(5){animation-delay:4s;}
+.mural-memorias img:nth-child(6){animation-delay:5s;}
+.mural-memorias img:nth-child(7){animation-delay:6s;}
+.mural-memorias img:nth-child(8){animation-delay:7s;}
+.mural-memorias img:nth-child(9){animation-delay:8s;}
+.mural-memorias img:nth-child(10){animation-delay:9s;}
+.mural-memorias img:nth-child(11){animation-delay:10s;}
+.mural-memorias img:nth-child(12){animation-delay:11s;}
+
+@keyframes aparecerMemoria{
+
+    from{
+        opacity:0;
+        transform:scale(0.7);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+
+}
+.temporada2-texto{
+    margin-bottom:60px;
+}
+
+.mural-polaroid{
+    position:relative;
+    max-width:1200px;
+    height:1000px;
+    margin:auto;
+}
+
+.foto-principal{
+    position:absolute;
+
+    width:380px;
+    height:500px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    left:50%;
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+    box-shadow:0 0 25px rgba(255,255,255,.25);
+
+    opacity:0;
+
+    animation:aparecerPrincipal 2s forwards;
+}
+
+.polaroid{
+    position:absolute;
+
+    width:180px;
+    height:240px;
+
+    object-fit:cover;
+
+    background:white;
+
+    padding:10px 10px 40px;
+
+    box-sizing:border-box;
+
+    box-shadow:0 0 20px rgba(255,255,255,.15);
+
+    opacity:0;
+}
+
+.p1{
+    top:40px;
+    left:80px;
+    transform:rotate(-12deg);
+    animation:polaroid 1s forwards 2s;
+}
+
+.p2{
+    top:100px;
+    right:120px;
+    transform:rotate(10deg);
+    animation:polaroid 1s forwards 3s;
+}
+
+.p3{
+    top:320px;
+    left:20px;
+    transform:rotate(-8deg);
+    animation:polaroid 1s forwards 4s;
+}
+
+.p4{
+    top:300px;
+    right:40px;
+    transform:rotate(7deg);
+    animation:polaroid 1s forwards 5s;
+}
+
+.p5{
+    top:650px;
+    left:60px;
+    transform:rotate(-15deg);
+    animation:polaroid 1s forwards 6s;
+}
+
+.p6{
+    top:650px;
+    right:80px;
+    transform:rotate(12deg);
+    animation:polaroid 1s forwards 7s;
+}
+
+.p7{
+    top:40px;
+    left:380px;
+    transform:rotate(-5deg);
+    animation:polaroid 1s forwards 8s;
+}
+
+.p8{
+    top:40px;
+    right:380px;
+    transform:rotate(5deg);
+    animation:polaroid 1s forwards 9s;
+}
+
+.p9{
+    bottom:40px;
+    left:320px;
+    transform:rotate(-8deg);
+    animation:polaroid 1s forwards 10s;
+}
+
+.p10{
+    bottom:40px;
+    right:320px;
+    transform:rotate(8deg);
+    animation:polaroid 1s forwards 11s;
+}
+
+.p11{
+    bottom:180px;
+    left:50%;
+    transform:translateX(-50%) rotate(-3deg);
+    animation:polaroid 1s forwards 12s;
+}
+@keyframes aparecerPrincipal{
+
+    from{
+        opacity:0;
+        transform:
+        translate(-50%,-50%)
+        scale(.7);
+    }
+
+    to{
+        opacity:1;
+        transform:
+        translate(-50%,-50%)
+        scale(1);
+    }
+
+}
+
+@keyframes polaroid{
+
+    from{
+        opacity:0;
+    }
+
+    to{
+        opacity:1;
+    }
+
+}
+
+/* temporada3 */
+.temporada3{
+    position:relative;
+    z-index:2;
+    padding:40px 20px;
+    min-height:100vh;
+}
+
+.subtitulo-cartas{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.carta-container{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+}
+
+.carta{
+    display:none;
+
+    background:#fffaf5;
+
+    color:#333;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    text-align:left;
+
+    line-height:1.9;
+
+    font-size:18px;
+
+    box-shadow:0 0 25px rgba(255,255,255,.15);
+}
+
+.carta h2{
+    text-align:center;
+    color:#651c32;
+}
+
+#btnCarta{
+    margin-top:30px;
+}
+.presentes-container{
+
+display:grid;
+
+grid-template-columns:
+repeat(3,1fr);
+
+gap:20px;
+
+margin-top:30px;
+
+}
+
+.presente{
+
+font-size:80px;
+
+cursor:pointer;
+
+text-align:center;
+
+transition:.3s;
+
+}
+
+.presente:hover{
+
+transform:scale(1.1);
+
+}
+
+.presente img{
+
+width:180px;
+
+height:240px;
+
+object-fit:cover;
+
+border-radius:15px;
+
+box-shadow:
+0 0 15px rgba(255,255,255,.2);
+
+}
+
+.aviso-importante{
+
+margin-top:40px;
+
+padding:30px;
+
+background:rgba(246, 36, 36, 0.392);
+
+border-radius:20px;
+
+line-height:1.8;
+
+text-align:center;
+
+}
+/* CRIAÇÃO DO PUZZLE */
+
+.puzzle-container{
+
+width:520px;
+height:520px;
+
+margin:40px auto;
+
+display:grid;
+
+grid-template-columns:repeat(5,1fr);
+grid-template-rows:repeat(2,1fr);
+
+position:relative;
+
+}
+
+.foto-puzzle{
+
+position:absolute;
+
+width:100%;
+height:100%;
+
+object-fit:cover;
+
+border-radius:15px;
+
+}
+
+.peca{
+
+background:#7f1515;
+
+border:2px solid #fff;
+
+cursor:pointer;
+
+transition:.5s;
+
+z-index:2;
+
+}
+
+.peca:hover{
+
+background:#8a181893;
+
+}
+
+/* CONTRATO */
+.contrato{
+    position:relative;
+    z-index:2;
+    padding:40px 20px;
+    min-height:100vh;
+}
+
+.caixa-contrato{
+    max-width:900px;
+    margin:auto;
+    background:#651c32;
+    padding:30px;
+    border-radius:20px;
+    line-height:1.8;
+}
+
+.assinatura{
+    margin-top:40px;
+    text-align:center;
+}
+
+.assinatura input{
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    margin:0 10px;
+}
+
+.tela-analise{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:80vh;
+    text-align:center;
+    font-size:28px;
+}
+
+.resultado-contrato{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    line-height:2;
+    font-size: 22px;
+}
+
+.selo-aprovado{
+    font-size:60px;
+    margin-bottom:25px;
+    font-weight: bold;
+    color: #ff4d6d;
+    text-align: center;
+}
+.clausula{
+    opacity:0;
+    transform:translateY(20px);
+}
+/* PARTE FINAL*/
+.final-container{
+    position:relative;
+    z-index:2;
+    min-height:100vh;
+    padding:40px 20px;
+}
+
+.video-area{
+    max-width:900px;
+    margin:40px auto;
+}
+
+.video-area video{
+    width:100%;
+    border-radius:20px;
+}
+
+.mensagem-final{
+    text-align:center;
+    margin-top:40px;
+    font-size:28px;
+    line-height:2;
+}
+.frase-poscredito{
+    opacity:0;
+    transform:translateY(15px);
+}
